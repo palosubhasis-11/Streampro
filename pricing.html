@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pricing | StreamPro</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                Stream<span>Pro.</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav mx-auto gap-lg-3">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="features.html">Features</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="pricing.html">Pricing</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                </ul>
+
+                <a href="contact.html" class="btn btn-primary">
+                    Get Started
+                </a>
+
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Pricing Hero -->
+    <section class="pricing-hero">
+        <div class="container text-center">
+
+            <span class="hero-tag">SIMPLE PRICING</span>
+
+            <h1 class="pricing-main-title">
+                Plans That Grow With<br>
+                Your <span>Business</span>
+            </h1>
+
+            <p class="pricing-intro">
+                Choose the right plan for your streaming business.
+                Start small and scale as your audience grows.
+            </p>
+
+            <!-- Billing Toggle -->
+            <div class="billing-toggle">
+
+                <button class="billing-btn active"
+                        data-billing="monthly">
+                    Monthly
+                </button>
+
+                <button class="billing-btn"
+                        data-billing="yearly">
+                    Yearly
+                    <span class="save-label">Save 2 months</span>
+                </button>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Pricing Cards -->
+    <section class="pricing-section">
+        <div class="container">
+
+            <div class="row g-4 justify-content-center">
+
+                <!-- Starter Plan -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="pricing-card">
+
+                        <h4>Starter</h4>
+
+                        <p class="plan-description">
+                            Perfect for individuals and small creators.
+                        </p>
+
+                        <div class="price-area">
+
+                            <span class="currency">₹</span>
+
+                            <span class="plan-price"
+                                  data-monthly="999"
+                                  data-yearly="9990">
+                                999
+                            </span>
+
+                            <span class="price-period">
+                                / month
+                            </span>
+
+                        </div>
+
+                        <p class="billing-note">
+                            Billed monthly
+                        </p>
+
+                        <a href="contact.html"
+                           class="btn btn-outline-primary pricing-btn">
+                            Get Started
+                        </a>
+
+                        <hr>
+
+                        <h6>What's included:</h6>
+
+                        <ul class="pricing-list">
+                            <li>Basic Video Hosting</li>
+                            <li>10 GB Storage</li>
+                            <li>Basic Analytics</li>
+                            <li>Email Support</li>
+                            <li>Single Admin Account</li>
+                        </ul>
+
+                    </div>
+                </div>
+
+
+                <!-- Professional Plan -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="pricing-card popular-plan">
+
+                        <span class="popular-label">
+                            MOST POPULAR
+                        </span>
+
+                        <h4>Professional</h4>
+
+                        <p class="plan-description">
+                            Ideal for growing businesses and brands.
+                        </p>
+
+                        <div class="price-area">
+
+                            <span class="currency">₹</span>
+
+                            <span class="plan-price"
+                                  data-monthly="2499"
+                                  data-yearly="24990">
+                                2499
+                            </span>
+
+                            <span class="price-period">
+                                / month
+                            </span>
+
+                        </div>
+
+                        <p class="billing-note">
+                            Billed monthly
+                        </p>
+
+                        <a href="contact.html"
+                           class="btn btn-primary pricing-btn">
+                            Get Started
+                        </a>
+
+                        <hr>
+
+                        <h6>What's included:</h6>
+
+                        <ul class="pricing-list">
+                            <li>Advanced Video Hosting</li>
+                            <li>100 GB Storage</li>
+                            <li>Live Streaming</li>
+                            <li>Advanced Analytics</li>
+                            <li>Priority Support</li>
+                            <li>Multiple Admin Accounts</li>
+                        </ul>
+
+                    </div>
+                </div>
+
+
+                <!-- Enterprise Plan -->
+                <div class="col-md-6 col-lg-4">
+
+                    <div class="pricing-card">
+
+                        <h4>Enterprise</h4>
+
+                        <p class="plan-description">
+                            For large businesses with custom needs.
+                        </p>
+
+                        <div class="enterprise-price">
+                            Custom Pricing
+                        </div>
+
+                        <p class="billing-note">
+                            Tailored to your requirements
+                        </p>
+
+                        <a href="contact.html"
+                           class="btn btn-outline-primary pricing-btn">
+                            Contact Sales
+                        </a>
+
+                        <hr>
+
+                        <h6>What's included:</h6>
+
+                        <ul class="pricing-list">
+                            <li>Unlimited Video Hosting</li>
+                            <li>Custom Storage</li>
+                            <li>Advanced Live Streaming</li>
+                            <li>Custom Integrations</li>
+                            <li>Dedicated Support</li>
+                            <li>Custom Solutions</li>
+                        </ul>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Pricing Comparison -->
+    <section class="comparison-section">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <p class="section-subtitle">COMPARE PLANS</p>
+
+                <h2 class="section-title">
+                    Find the Right Plan for You
+                </h2>
+
+            </div>
+
+            <div class="table-responsive">
+
+                <table class="table comparison-table">
+
+                    <thead>
+                        <tr>
+                            <th>Features</th>
+                            <th>Starter</th>
+                            <th>Professional</th>
+                            <th>Enterprise</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Video Hosting</td>
+                            <td>Basic</td>
+                            <td>Advanced</td>
+                            <td>Unlimited</td>
+                        </tr>
+
+                        <tr>
+                            <td>Storage</td>
+                            <td>10 GB</td>
+                            <td>100 GB</td>
+                            <td>Custom</td>
+                        </tr>
+
+                        <tr>
+                            <td>Live Streaming</td>
+                            <td>—</td>
+                            <td>Yes</td>
+                            <td>Yes</td>
+                        </tr>
+
+                        <tr>
+                            <td>Analytics</td>
+                            <td>Basic</td>
+                            <td>Advanced</td>
+                            <td>Advanced</td>
+                        </tr>
+
+                        <tr>
+                            <td>Customer Support</td>
+                            <td>Email</td>
+                            <td>Priority</td>
+                            <td>Dedicated</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- CTA Section -->
+    <section class="pricing-cta">
+
+        <div class="container text-center">
+
+            <h2>Still Have Questions?</h2>
+
+            <p>
+                Our team can help you find the right
+                streaming solution for your business.
+            </p>
+
+            <a href="contact.html" class="btn btn-light btn-lg">
+                Talk to Our Team
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer-section">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6">
+
+                    <h3 class="footer-logo">
+                        Stream<span>Pro.</span>
+                    </h3>
+
+                    <p class="footer-description">
+                        Empowering businesses and creators to
+                        launch, manage and grow their own video
+                        streaming platforms.
+                    </p>
+
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+
+                    <h5>Quick Links</h5>
+
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+
+                    <h5>Solutions</h5>
+
+                    <ul class="footer-links">
+                        <li><a href="features.html">Video Hosting</a></li>
+                        <li><a href="features.html">Live Streaming</a></li>
+                        <li><a href="features.html">Monetization</a></li>
+                        <li><a href="features.html">Analytics</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+
+                    <h5>Get In Touch</h5>
+
+                    <ul class="footer-links">
+                        <li>support@streampro.com</li>
+                        <li>India</li>
+                        <li>Monday - Friday</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 StreamPro. All Rights Reserved.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
