@@ -83,13 +83,13 @@ GitHub: https://github.com/palosubhasis-11
 ## Website Screenshots
 
 ### 1. Homepage
-![StreamPro Homepage](assets/home.png)
+![StreamPro Homepage](home.png)
 
 ### 2. Features Page
-![StreamPro Features](assets/features.png)
+![StreamPro Features](features.png)
 
 ### 3. Pricing Page
-![StreamPro Pricing](assets/pricing.png)
+![StreamPro Pricing](pricing.png)
 
 ### 4. Contact Page
-![StreamPro Contact](assets/contact.png)
+![StreamPro Contact](contact.png)
